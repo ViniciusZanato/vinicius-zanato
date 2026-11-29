@@ -1,74 +1,167 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Site pessoal com informações sobre mim e meus projetos.">
-    <meta name="author" content="Vinícius Zanato Velloso">
-    <meta name="keywords" content="site pessoal, portfólio, desenvolvedor web">
-    <meta name="robots" content="index, follow">
-    <title>About Me</title>
-    <link rel="stylesheet" href="dist/css/main.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Vinícius Zanato Velloso">
+  <meta name="description" content="Front-End Developer focused on responsive interfaces, UI and UX. Skills, projects and design work by Vinícius Zanato Velloso.">
+  <meta name="keywords" content="portfolio, front-end developer, web developer, UI, UX">
+  <meta name="robots" content="index, follow">
+  <title>Vinícius Zanato Velloso | Front-End Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./dist/css/main.css">
 </head>
-
 <body>
-    <header class="header">
-        <input id="toggle" class="toggle" type="checkbox">
-    </header>
 
-    <main class="main">
-        <div class="photo-container">
-            <div class="photo">
-                <img src="src/img/me.png" alt="">
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top">Vinícius Zanato</a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#uxui">UX/UI</a>
+        <a href="#about">About me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="handle">@zanato_o</p>
+          <h1 class="name"><span>Vinícius</span><span>Zanato Velloso</span></h1>
+          <p class="tagline">Front-End Developer building responsive, accessible interfaces, with a soft spot for UI and UX.</p>
+          <div class="actions">
+            <a class="btn" href="#projects">See my work</a>
+            <a class="link-quiet" href="https://www.linkedin.com/in/vin%C3%ADcius-zanato-985b03205/" target="_blank" rel="noopener">Talk on LinkedIn</a>
+          </div>
+        </div>
+        <img class="portrait" src="src/img/me.png" alt="Portrait of Vinícius Zanato" width="340" height="425">
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 class="section-title" id="skills-title">Skills, from strongest to still growing</h2>
+        <div class="ladder">
+          <div class="tier">
+            <div>
+              <p class="tier-name">Master</p>
+              <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
             </div>
-            <p class="tag">
-                @zanato_o
-            </p>
-        </div>
-
-        <div class="buttons-container">
-            <div class="buttons">
-                <a href="pages/skills.html">
-                    <button class="button">
-                        Skills
-                    </button>
-                </a>
-
-                <a href="pages/projects.html">
-                    <button class="button">
-                        Projects
-                    </button>
-                </a>
-
-                <a href="pages/uxui.html">
-                    <button class="button">
-                        UX - UI
-                    </button>
-                </a>
-
-                <a href="pages/aboutme.html">
-                    <button class="button">
-                        About Me
-                    </button>
-                </a>
+            <ul class="chips"><li>HTML5</li><li>CSS3</li></ul>
+          </div>
+          <div class="tier">
+            <div>
+              <p class="tier-name">Expert</p>
+              <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
             </div>
+            <ul class="chips"><li>JavaScript</li><li>Figma</li></ul>
+          </div>
+          <div class="tier">
+            <div>
+              <p class="tier-name">Advanced</p>
+              <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+            </div>
+            <ul class="chips"><li>Git</li><li>MySQL</li><li>Bootstrap</li></ul>
+          </div>
+          <div class="tier">
+            <div>
+              <p class="tier-name">Advanced</p>
+              <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+            </div>
+            <ul class="chips"><li>React</li></ul>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div class="social-links-container">
-            <a href="https://www.instagram.com/zanato_o/?next=%2F" target="_blank">
-                <img src="src/img/icons/instagram-white-icon.png" alt="" class="icon">
-            </a>
-            <a href="https://github.com/ViniciusZanato" target="_blank">
-                <img src="src/img/icons/github-white-icon.png" alt="" class="icon git">
-            </a>
-            <a href="https://www.linkedin.com/in/vin%C3%ADcius-zanato-985b03205/" target="_blank">
-                <img src="src/img/icons/linkedin-white-icon.png" alt="" class="icon">
-            </a>
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 class="section-title" id="projects-title">Projects I've worked on</h2>
+        <div class="proj-list">
+          <a class="proj" href="https://portal.fgv.br/" target="_blank" rel="noopener">
+            <span class="proj-name">FGV</span> <!-- <span class="proj-site">portal.fgv.br</span> -->
+          </a>
+          <a class="proj" href="https://cnplus.cancaonova.com/" target="_blank" rel="noopener">
+            <span class="proj-name">CNPLUS</span> <!-- <span class="proj-site">cnplus.cancaonova.com</span> -->
+          </a>
+          <a class="proj" href="https://www.cancaonova.com/" target="_blank" rel="noopener">
+            <span class="proj-name">Canção Nova</span> <!-- <span class="proj-site">cancaonova.com</span> -->
+          </a>
         </div>
-    </main>
+      </div>
+    </section>
 
-    <script src="src/js/main.js"></script>
+    <section class="section" id="uxui" aria-labelledby="uxui-title">
+      <div class="wrap">
+        <h2 class="section-title" id="uxui-title">UX/UI work</h2>
+        <div class="ux-grid">
+          <div class="ux-note">
+            <p>These are small, self-contained demonstrations of my skills and approach to design. They are only a fraction of what I can do.</p>
+            <p>Larger projects I've contributed to professionally can't be shown publicly: they were built with company-owned accounts and tools, under confidentiality restrictions.</p>
+          </div>
+          <div>
+            <div class="tabs" role="tablist" aria-label="Design projects">
+              <button class="tab" role="tab" id="t-move" aria-controls="p-move" aria-selected="true">Moving service landing page</button>
+              <button class="tab" role="tab" id="t-music" aria-controls="p-music" aria-selected="false" tabindex="-1">Music app</button>
+              <button class="tab" role="tab" id="t-barber" aria-controls="p-barber" aria-selected="false" tabindex="-1">Barber shop landing page</button>
+            </div>
+
+            <div class="frame" role="tabpanel" id="p-move" aria-labelledby="t-move">
+              <iframe loading="lazy" title="Moving service landing page in Figma" src="https://embed.figma.com/design/oypdBLQCcy9GSjKimK8Iaq/Move?node-id=28-315&amp;embed-host=share" allowfullscreen></iframe>
+            </div>
+            <div class="frame" role="tabpanel" id="p-music" aria-labelledby="t-music" hidden>
+              <iframe loading="lazy" title="Music app in Figma" src="https://embed.figma.com/design/vDYPAJ6BlJEemxPyXAygAp/Music-App?node-id=0-1&amp;embed-host=share" allowfullscreen></iframe>
+            </div>
+            <div class="frame" role="tabpanel" id="p-barber" aria-labelledby="t-barber" hidden>
+              <iframe loading="lazy" title="Barber shop landing page in Figma" src="https://embed.figma.com/design/t0tw4sm7yFgybJhxFp7qIP/Barber-Page?embed-host=share" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 class="section-title" id="about-title">About me</h2>
+        <div class="about-grid">
+          <div class="about-side">
+            <img class="about-photo" src="src/img/me_2.png" alt="Vinícius Zanato Velloso" loading="lazy" width="300" height="300">
+            <p class="about-name">Vinícius Zanato Velloso</p>
+            <ul class="stack" aria-label="My stack">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>SQL</li><li>React</li><li>Bootstrap</li><li>Figma</li><li>Git</li>
+            </ul>
+          </div>
+          <div class="about-text">
+            <p>I am a Front-End Developer with a degree in Systems Analysis and Development and a little over 2 years of professional experience in the technology industry. I currently work at The One IT, where I have been developing my practical experience in creating and maintaining web applications, working primarily with Front-End development and technologies focused on building modern and responsive interfaces.</p>
+            <p>Throughout my professional journey, I have had the opportunity to work on different projects and challenges, improving not only my technical skills but also my ability to understand requirements, solve problems, and turn ideas into functional and intuitive interfaces. I always strive to write clean and organized code, follow good development practices, and create experiences that are both efficient and enjoyable for users.</p>
+            <p>I have a particular interest in interface development, UI/UX, and design, as I enjoy combining the technical aspects of programming with a stronger focus on aesthetics, usability, and user experience. I believe that a good application should not only work properly, but also be clear, responsive, accessible, and visually appealing.</p>
+            <p>Throughout my career, I have continuously sought to learn new technologies and improve my knowledge. I enjoy understanding how things work, experimenting with new tools, and applying what I learn to real-world projects. Currently, my goal is to continue growing as a professional, expanding my Front-End development skills, and deepening my knowledge of interface design and user experience.</p>
+            <p>Outside of work, I also enjoy working on personal projects, exploring new ideas, and turning concepts into functional applications. These projects allow me to put my knowledge into practice, experiment with different approaches, and keep learning while working on things that genuinely interest me.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-title">Have a project or an opening in mind?</p>
+      <div class="social">
+        <a href="https://github.com/ViniciusZanato" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/vin%C3%ADcius-zanato-985b03205/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/zanato_o/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <p class="copy">© <span id="year"></span> Vinícius Zanato Velloso</p>
+    </div>
+  </footer>
+
+  <script src="./src/js/main.js" defer></script>
 </body>
-
 </html>
