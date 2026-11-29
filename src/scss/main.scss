@@ -256,7 +256,8 @@ a {
   max-width: 340px;
 
   @include tablet-down {
-    max-width: 260px;
+    max-width: 200px;
+    height: auto;
     justify-self: center;
     order: -1;
   }
